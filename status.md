@@ -18,7 +18,7 @@ Short answers for the below questions suffice. If you want to alter your plan fo
 
 #### What have you done for your project so far?
 
-Right I am pretty much done with the mechanical part of the project: getting the ideal amounts of how much to consume given a budget constraint.
+Right now I am pretty much done with the mechanical part of the project: getting the ideal amounts of how much to consume given a budget constraint.
 
 #### What have you not done for your project yet?
 
