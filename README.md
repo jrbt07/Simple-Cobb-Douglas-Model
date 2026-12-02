@@ -1,13 +1,13 @@
 This is a utility maximizer based on a Cobb-Douglas model. 
 
-#Important assumption made for the program
+# Important assumption made for the program
 For the sake of precision, let's assume that the goods are fractional i.e. I can buy 1.5 units of something. The reason being is that rounding down may cause imprecisions
-when calculating the total utility.
+when calculating the total utility. Additionally, the user can round down/round up according to his/her needs. This is why the program will almost always return decimal values.
 
-#Libraries
+# Libraries
 The libraries used for this project are sympy, matplotlib, and numpy.
 
-#Sources that helped a lot the development of this project
+# Sources that helped a lot in the development of this project
 
 Cobb-Douglas example: https://youtu.be/gQJqe8HNp50
 Systems of equations in sympy: https://youtu.be/bvyv9mtPrYk
