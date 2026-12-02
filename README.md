@@ -1,7 +1,7 @@
 This is a utility maximizer based on a Cobb-Douglas model. 
 
 # Important assumption made for the program
-For the sake of precision, let's assume that the goods are fractional i.e. I can buy 1.5 units of something. The reason being is that rounding down may cause imprecisions
+For the sake of precision, let's assume that the goods are fractional i.e. I can buy 1.5 or 1.3 or 2.888 units of something. The reason being is that rounding down may cause imprecisions
 when calculating the total utility. Additionally, the user can round down/round up according to his/her needs. This is why the program will almost always return decimal values.
 
 # Libraries
