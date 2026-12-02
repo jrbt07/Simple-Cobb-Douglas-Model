@@ -1,8 +1,7 @@
 This is a utility maximizer based on a Cobb-Douglas model. 
 
 # Important assumption made for the program
-For the sake of precision, let's assume that the goods are fractional i.e. I can buy 1.5 or 1.3 or 2.888 units of something. The reason being is that rounding down may cause imprecisions
-when calculating the total utility. Additionally, the user can round down/round up according to his/her needs. This is why the program will almost always return decimal values.
+For the sake of precision, let's assume that the goods are fractional i.e. I can buy 1.5 or 1.3 or 2.888 units of something. The reason being is the program is meant to be as precise as possible, and rounding to an integer decreases precision. We don't want, however, to have a lot of decimal places, so it was decided to have at most 3 decimal places for each final answer produced by the program. One could argue that decimal answers do not make sense, but the user can easily round down/round up the program's outputs as he/she sees fit, depending on each situation. Once again, the idea is to get a reasonable precision in the final answer.
 
 # Libraries
 The libraries used for this project are sympy, matplotlib, and numpy.
