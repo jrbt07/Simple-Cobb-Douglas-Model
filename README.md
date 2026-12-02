@@ -1,0 +1,16 @@
+This is a utility maximizer based on a Cobb-Douglas model. 
+
+#Important assumption made for the program
+For the sake of precision, let's assume that the goods are fractional i.e. I can buy 1.5 units of something. The reason being is that rounding down may cause imprecisions
+when calculating the total utility.
+
+#Libraries
+The libraries used for this project are sympy, matplotlib, and numpy.
+
+#Sources that helped a lot the development of this project
+
+Cobb-Douglas example: https://youtu.be/gQJqe8HNp50
+Systems of equations in sympy: https://youtu.be/bvyv9mtPrYk
+Langrange multpliers in python: https://youtu.be/mIAOWXspcvY
+Try-Except: https://youtu.be/V_NXT2-QIlE
+Visualization with matplotlib: https://youtu.be/50SuwWnIJxM & https://youtu.be/_bBSgvixkOc & https://youtu.be/3jLzG5hUSMc & https://matplotlib.org/stable/index.html
