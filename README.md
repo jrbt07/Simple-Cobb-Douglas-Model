@@ -8,7 +8,7 @@ For the sake of precision, let's assume that the goods are fractional i.e. I can
 The libraries used for this project are sympy, matplotlib, and numpy.
 
 # Use of AI
-I commented the lines where I used AI with ###, explaining exactly what AI help me figure out. It was not much, but I needed  help to understand some features of the libraries I used (specified below).
+I commented the lines where I used AI with ###, explaining exactly what AI help me figure out. It was not much, but I needed  help to understand some features of the libraries I used.
 
 Specifically, I used AI to:
 
