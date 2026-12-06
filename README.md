@@ -1,4 +1,4 @@
-This is a utility maximizer based on a Cobb-Douglas model. 
+# VIDEO PRESENTATION AT THE BOTTOM OF THIS README FILE
 
 # Important assumption made for the program
 
