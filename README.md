@@ -35,3 +35,7 @@ Langrange multpliers in python (even though I did not use them in the final vers
 Try-Except: https://youtu.be/V_NXT2-QIlE
 
 Visualization with matplotlib: https://youtu.be/50SuwWnIJxM & https://youtu.be/_bBSgvixkOc & https://youtu.be/3jLzG5hUSMc & https://matplotlib.org/stable/index.html
+
+# Video Presentation
+
+https://youtu.be/Rf0u3rGdSmc
